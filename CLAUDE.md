@@ -61,18 +61,9 @@ This protocol applies when ending a Beads implementation workflow. It is subordi
 
 ## Build & Test
 
-_Add your build and test commands here_
-
 ```bash
-# Example:
-# npm install
-# npm test
+go build ./...
+go test ./...             # CI does not run the tests today, so run them locally
+golangci-lint run ./...
+go mod tidy -diff         # CI fails if go mod tidy would change go.mod or go.sum
 ```
-
-## Architecture Overview
-
-_Add a brief overview of your project architecture_
-
-## Conventions & Patterns
-
-_Add your project-specific conventions here_
